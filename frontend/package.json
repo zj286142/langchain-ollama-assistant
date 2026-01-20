@@ -1,0 +1,20 @@
+{
+  "name": "ollama-chat-frontend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "cross-env NODE_NO_WARNINGS=1 vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "axios": "^1.6.8",
+    "vite": "^5.2.0",
+    "vue": "^3.4.21"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0"
+  }
+}
